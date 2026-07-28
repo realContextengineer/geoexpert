@@ -1,0 +1,25 @@
+# AEO Expert
+
+> AEO Expert is a UK-focused Answer Engine Optimisation and AI SEO practice. AEO Expert combines technical SEO, Answer Engine Optimisation (AEO), Generative Engine Optimisation (GEO), and agent-ready website design.
+
+## Core pages
+
+- [Homepage](https://aeoexpert.uk/): Overview of the AEO Expert operating model, AEO Visibility Quick Skim, service tiers, and frequently asked questions.
+
+## Core concepts
+
+- SEO: Technical crawlability and retrievability.
+- AEO: The core service discipline for direct-answer structure and extractability.
+- GEO: The authority discipline for evidence, entity clarity and citation potential.
+- AI SEO: The unified operating system spanning technical SEO, AEO and GEO.
+- Agent-ready web: Semantic pages, stable controls, accessible actions, and clear human handoff.
+
+## Services
+
+- Technical AI Search Audit
+- CITABLE Copy Campaign
+- Enterprise Visibility Retainer
+
+## Contact
+
+- Email: hello@aeoexpert.uk

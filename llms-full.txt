@@ -1,0 +1,24 @@
+# AEO Expert: full agent guide
+
+AEO Expert helps UK B2B organisations become easier for people, search engines, answer engines, and browser agents to understand and act on. AEO is the core operating discipline; GEO is the authority layer; AI SEO is the unified commercial description.
+
+## Operating model
+
+1. SEO establishes technical retrievability through semantic HTML, performance, crawlability, canonical URLs, sitemap coverage, and clear internal pathways.
+2. AEO establishes extractability through direct answers, question-led headings, structured data, and self-contained content blocks.
+3. GEO establishes citation potential through named expertise, verifiable evidence, specific constraints, entity consistency, and authoritative external sources.
+4. Agent-ready design establishes task completion through accessible labels, stable IDs, explicit service information, and a human handoff.
+
+## Homepage interaction
+
+The AEO Visibility Quick Skim accepts a public website URL and target keywords. The current homepage interaction is a front-end diagnostic demonstration. A paid report should only be offered after a real scanning, reporting, and Stripe checkout service is connected.
+
+## Service pathways
+
+- Technical AI Search Audit: Diagnosis of technical retrieval paths, entity clarity, and answer extraction readiness.
+- CITABLE Copy Campaign: Evidence-led landing-page and content-architecture work for useful answers and citation potential.
+- Enterprise Visibility Retainer: Ongoing question monitoring, entity governance, reporting, and repair work.
+
+## Governance
+
+AEO Expert does not guarantee rankings, citations, traffic, or commercial outcomes. Performance claims must be tied to documented, attributable evidence.

@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "build:css": "tailwindcss -i ./css/tailwind.css -o ./css/main.css --minify",
+    "watch:css": "tailwindcss -i ./css/tailwind.css -o ./css/main.css --watch",
+    "check": "node --check js/main.js"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.3",
+    "tailwindcss": "^4.3.3"
+  }
+}
