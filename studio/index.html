@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>AEO Expert Studio — Editorial control</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/main.css?v=20260729-studio" />
+    <link rel="stylesheet" href="studio.css?v=20260729-studio" />
+  </head>
+  <body class="studio-body">
+    <div class="studio-atmosphere" aria-hidden="true"></div>
+    <div class="studio-shell">
+      <header class="studio-header">
+        <a class="studio-brand" href="../" aria-label="Return to AEO Expert website">
+          <span class="studio-mark">A</span>
+          <span>AEO <b>Expert</b><small>STUDIO</small></span>
+        </a>
+        <div class="studio-header-meta"><span class="status-dot"></span><span>LOCAL CONTROL PLANE</span><a href="../insights/">View Insights ↗</a></div>
+      </header>
+
+      <main>
+        <section id="auth-panel" class="studio-card auth-card" aria-labelledby="auth-title">
+          <div class="section-kicker">PRIVATE EDITORIAL DESK / 01</div>
+          <h1 id="auth-title">Keep the answer layer yours.</h1>
+          <p class="lede">Sign in to review AEO Expert drafts, control Hermes’ editorial authority and publish only when you are ready.</p>
+          <form id="magic-link-form" class="auth-form">
+            <label for="email">Owner email</label>
+            <div class="input-action-row"><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required /><button class="button-primary" type="submit">Send sign-in link <span>↗</span></button></div>
+          </form>
+          <p id="auth-message" class="studio-message" role="status"></p>
+          <div class="boundary-note"><span>BOUNDARY</span><p>Hermes can be connected to the editorial data layer. This Studio does not grant access to HTML, CSS, JavaScript, GitHub or deployment.</p></div>
+        </section>
+
+        <section id="claim-panel" class="studio-card auth-card is-hidden" aria-labelledby="claim-title">
+          <div class="section-kicker">FIRST OWNER SETUP / 02</div>
+          <h1 id="claim-title">Claim the Studio.</h1>
+          <p class="lede">No Studio owner exists yet. Claim the first owner role for this authenticated account.</p>
+          <button id="claim-owner" class="button-primary" type="button">Claim owner access <span>↗</span></button>
+          <p id="claim-message" class="studio-message" role="status"></p>
+        </section>
+
+        <section id="studio-app" class="is-hidden" aria-label="AEO Expert Studio">
+          <div class="studio-hero">
+            <div><div class="section-kicker">EDITORIAL CONTROL PLANE / 03</div><h1>The AEO Expert Studio.</h1><p class="lede">Research can arrive here. Authority stays with you.</p></div>
+            <div class="studio-account"><span id="account-email"></span><button id="sign-out" class="button-quiet" type="button">Sign out</button></div>
+          </div>
+
+          <div id="studio-alert" class="studio-alert" role="status"></div>
+
+          <section class="studio-card control-card" aria-labelledby="authority-title">
+            <div class="card-heading"><div><div class="section-kicker">AGENT AUTHORITY</div><h2 id="authority-title">The override switch has guardrails.</h2></div><span class="safe-pill">SAFE BY DEFAULT</span></div>
+            <div class="policy-grid">
+              <article class="policy-panel" data-policy-scope="editorial">
+                <div class="policy-panel-head"><div><span class="policy-label">EDITORIAL AUTONOMY</span><h3 id="editorial-mode">Draft only</h3></div><span class="policy-icon">✦</span></div>
+                <p>Controls whether Hermes may move beyond drafting. Human publishing remains available to the owner.</p>
+                <div class="policy-state"><span class="status-dot"></span><span id="editorial-expires">Hermes cannot publish</span></div>
+                <div class="policy-actions"><button class="button-quiet" data-policy-action="draft" type="button">Keep draft-only</button><button class="button-primary" data-policy-action="publish" type="button">Arm publishing override</button></div>
+              </article>
+              <article class="policy-panel policy-locked" data-policy-scope="site">
+                <div class="policy-panel-head"><div><span class="policy-label">SITE MAINTENANCE</span><h3>Code locked</h3></div><span class="policy-icon">⌁</span></div>
+                <p>HTML, CSS, JavaScript, GitHub and deployment remain outside Hermes’ authority for this phase.</p>
+                <div class="policy-state"><span class="status-dot is-muted"></span><span>Disabled until explicitly expanded</span></div>
+                <div class="policy-actions"><button class="button-quiet" type="button" disabled>Future capability</button></div>
+              </article>
+            </div>
+          </section>
+
+          <div class="studio-columns">
+            <section class="studio-card queue-card" aria-labelledby="queue-title">
+              <div class="card-heading"><div><div class="section-kicker">EDITORIAL QUEUE</div><h2 id="queue-title">Drafts and published notes.</h2></div><button id="new-draft" class="button-primary" type="button">New draft <span>+</span></button></div>
+              <div id="queue-list" class="queue-list"><p class="empty-state">Loading the editorial queue…</p></div>
+            </section>
+
+            <section id="editor-card" class="studio-card editor-card is-hidden" aria-labelledby="editor-title">
+              <div class="card-heading"><div><div class="section-kicker">ARTICLE WORKSPACE</div><h2 id="editor-title">New draft.</h2></div><span id="editor-status" class="status-badge">DRAFT</span></div>
+              <form id="draft-form" class="draft-form">
+                <input id="post-id" type="hidden" />
+                <div class="form-grid"><label>Title<input id="post-title" required /></label><label>Slug<input id="post-slug" required placeholder="what-is-aeo" /></label></div>
+                <div class="form-grid"><label>Kicker<input id="post-kicker" placeholder="FOUNDATION / AEO" /></label><label>Category<select id="post-category"></select></label></div>
+                <label>Excerpt<textarea id="post-excerpt" rows="2"></textarea></label>
+                <div class="form-grid"><label>SEO title<input id="post-seo-title" /></label><label>Meta description<input id="post-meta-description" /></label></div>
+                <label>Article body (Markdown)<textarea id="post-body" rows="12" required></textarea></label>
+                <label>Evidence references <span class="field-hint">one URL or Qdrant/source reference per line</span><textarea id="post-evidence" rows="4" placeholder="https://source.example/paper"></textarea></label>
+                <div class="editor-actions"><button class="button-quiet" id="save-draft" type="submit">Save draft</button><button class="button-quiet" id="mark-review" type="button">Send to review</button><button class="button-primary" id="publish-post" type="button">Publish note ↗</button></div>
+              </form>
+              <p id="editor-message" class="studio-message" role="status"></p>
+            </section>
+          </div>
+
+          <section class="studio-card audit-card" aria-labelledby="audit-title">
+            <div class="card-heading"><div><div class="section-kicker">ACCOUNTABILITY</div><h2 id="audit-title">Recent control events.</h2></div><span class="safe-pill">AUDIT LOG</span></div>
+            <div id="audit-list" class="audit-list"><p class="empty-state">Loading audit history…</p></div>
+          </section>
+        </section>
+      </main>
+      <footer class="studio-footer"><span>AEO Expert / Editorial control plane</span><span>Draft authority is separate from site authority.</span></footer>
+    </div>
+    <script type="module" src="studio.js?v=20260729-studio"></script>
+  </body>
+</html>
