@@ -33,10 +33,10 @@ function renderQueue() {
     return;
   }
   list.innerHTML = state.posts.map((post) => `
-    <button class="queue-item ${state.selectedPost?.id === post.id ? "is-selected" : ""}" data-post-id="${escapeHtml(post.id)}" type="button">
+    <button class="queue-item ${state.selectedPost?.id === post.id ? "is-selected" : ""}" data-post-id="${escapeHtml(post.id)}" data-status="${escapeHtml(post.status || "draft")}" type="button">
       <span class="queue-marker">${escapeHtml((post.kicker || post.title || "A").slice(0, 1).toUpperCase())}</span>
       <span><h3>${escapeHtml(post.title)}</h3><span class="queue-meta">${escapeHtml(post.category_slug || "uncategorised")} · ${formatDate(post.updated_at)}</span></span>
-      <span class="queue-status">${escapeHtml(post.status || "draft")}</span>
+      <span class="queue-status status-${escapeHtml(post.status || "draft")}">${escapeHtml(post.status || "draft")}</span>
     </button>`).join("");
   list.querySelectorAll("[data-post-id]").forEach((button) => {
     button.addEventListener("click", () => selectPost(button.dataset.postId));
@@ -51,9 +51,9 @@ function renderJobs() {
   }
   list.innerHTML = state.jobs.slice(0, 10).map((job) => {
     const brief = job.input?.brief || job.input?.question || job.input?.topic || "Bounded Studio job";
-    return `<article class="job-row"><div><h3>${escapeHtml(job.job_type.replaceAll("_", " "))}</h3>
+    return `<article class="job-row" data-status="${escapeHtml(job.status)}"><div><h3>${escapeHtml(job.job_type.replaceAll("_", " "))}</h3>
       <p>${escapeHtml(String(brief).slice(0, 180))}</p></div>
-      <span class="status-badge">${escapeHtml(job.status)} · ${formatDate(job.updated_at, true)}</span></article>`;
+      <span class="status-badge status-${escapeHtml(job.status)}">${escapeHtml(job.status)} · ${formatDate(job.updated_at, true)}</span></article>`;
   }).join("");
 }
 
@@ -69,7 +69,7 @@ function renderReleases() {
       ? `<div class="row-actions"><button class="button-primary" data-release-decision="approved" data-release-id="${release.id}" type="button">Approve</button>
          <button class="button-danger" data-release-decision="rejected" data-release-id="${release.id}" type="button">Reject</button></div>`
       : `<span class="status-badge">${escapeHtml(release.status)}</span>`;
-    return `<article class="release-row"><div><h3>${escapeHtml(post?.title || "Article release")}</h3>
+    return `<article class="release-row" data-status="${escapeHtml(release.status)}"><div><h3>${escapeHtml(post?.title || "Article release")}</h3>
       <p>${escapeHtml(release.reason || "Publication requested")} · ${formatDate(release.created_at, true)}</p></div>${decisionButtons}</article>`;
   }).join("");
   list.querySelectorAll("[data-release-decision]").forEach((button) => {
@@ -95,6 +95,7 @@ function renderPolicies() {
   $("editorial-mode").textContent = activePublish
     ? labels.publish
     : editorial.mode === "publish" ? labels.review : (labels[editorial.mode] || labels.review);
+  document.querySelector("[data-policy-scope='editorial']")?.setAttribute("data-mode", activePublish ? "publish" : editorial.mode);
   $("editorial-expires").textContent = activePublish
     ? `Expires ${formatDate(editorial.expires_at, true)}`
     : editorial.mode === "disabled" ? "Hermes editorial jobs stopped" : editorial.mode === "draft"

@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="../css/main.css?v=20260729-studio" />
-    <link rel="stylesheet" href="studio.css?v=20260729-studio" />
+    <link rel="stylesheet" href="studio.css?v=20260729-studio-v2" />
   </head>
   <body class="studio-body">
     <div class="studio-atmosphere" aria-hidden="true"></div>
@@ -45,14 +45,20 @@
 
         <section id="studio-app" class="is-hidden" aria-label="AEO Expert Studio">
           <div class="studio-hero">
-            <div><div class="section-kicker">EDITORIAL CONTROL PLANE / 03</div><h1>The AEO Expert Studio.</h1><p class="lede">Research can arrive here. Authority stays with you.</p></div>
+            <div class="studio-hero-copy"><div class="section-kicker">AEO EXPERT / EDITORIAL OPERATIONS</div><h1>Studio control.</h1><p class="lede">Brief Hermes, inspect the evidence and decide what leaves the room.</p></div>
             <div class="studio-account"><span id="account-email"></span><button id="sign-out" class="button-quiet" type="button">Sign out</button></div>
           </div>
 
           <div id="studio-alert" class="studio-alert" role="status"></div>
 
-          <section class="studio-card control-card" aria-labelledby="authority-title">
-            <div class="card-heading"><div><div class="section-kicker">AGENT AUTHORITY</div><h2 id="authority-title">The override switch has guardrails.</h2></div><span class="safe-pill">SAFE BY DEFAULT</span></div>
+          <nav class="studio-roadmap" aria-label="Editorial workflow">
+            <a href="#agent-jobs-title"><span>01</span><strong>Brief Hermes</strong><small>Choose a bounded job and give it a clear brief.</small></a>
+            <a href="#queue-title"><span>02</span><strong>Review the work</strong><small>Open the draft, check the evidence and edit it.</small></a>
+            <a href="#releases-title"><span>03</span><strong>Release or reject</strong><small>You make the final publishing decision.</small></a>
+          </nav>
+
+          <section class="studio-card control-card card-accent-violet" aria-labelledby="authority-title">
+            <div class="card-heading"><div class="heading-with-step"><span class="section-step">CONTROL</span><div><div class="section-kicker">AGENT AUTHORITY</div><h2 id="authority-title">What is Hermes allowed to do?</h2></div></div><span class="safe-pill">SAFE BY DEFAULT</span></div>
             <div class="policy-grid">
               <article class="policy-panel" data-policy-scope="editorial">
                 <div class="policy-panel-head"><div><span class="policy-label">EDITORIAL AUTONOMY</span><h3 id="editorial-mode">Draft only</h3></div><span class="policy-icon">✦</span></div>
@@ -74,8 +80,8 @@
             </div>
           </section>
 
-          <section class="studio-card agent-card" aria-labelledby="agent-jobs-title">
-            <div class="card-heading"><div><div class="section-kicker">AEO EXPERT / JOB BRIDGE</div><h2 id="agent-jobs-title">Give Hermes a bounded job.</h2></div><span class="safe-pill">NO SITE-CODE ACCESS</span></div>
+          <section class="studio-card agent-card card-accent-jade" aria-labelledby="agent-jobs-title">
+            <div class="card-heading"><div class="heading-with-step"><span class="section-step">01</span><div><div class="section-kicker">BRIEF HERMES</div><h2 id="agent-jobs-title">Start a piece of work.</h2><p class="section-intro">Choose exactly what you want AEO Expert to do. It cannot alter the website.</p></div></div><span class="safe-pill">BOUNDED JOB</span></div>
             <form id="agent-job-form" class="agent-job-form">
               <label>Job type
                 <select id="agent-job-type">
@@ -95,18 +101,18 @@
             <div id="agent-job-list" class="job-list"><p class="empty-state">No Hermes jobs queued.</p></div>
           </section>
 
-          <section class="studio-card releases-card" aria-labelledby="releases-title">
-            <div class="card-heading"><div><div class="section-kicker">RELEASE GATE</div><h2 id="releases-title">Publication requests.</h2></div><span class="safe-pill">HUMAN APPROVAL</span></div>
+          <section class="studio-card releases-card card-accent-bronze" aria-labelledby="releases-title">
+            <div class="card-heading"><div class="heading-with-step"><span class="section-step">03</span><div><div class="section-kicker">RELEASE GATE</div><h2 id="releases-title">Approve what goes public.</h2><p class="section-intro">Requested articles wait here until you approve or reject them.</p></div></div><span class="safe-pill bronze-pill">HUMAN APPROVAL</span></div>
             <div id="release-list" class="release-list"><p class="empty-state">No publication requests.</p></div>
           </section>
 
           <div class="studio-columns">
-            <section class="studio-card queue-card" aria-labelledby="queue-title">
-              <div class="card-heading"><div><div class="section-kicker">EDITORIAL QUEUE</div><h2 id="queue-title">Drafts and published notes.</h2></div><button id="new-draft" class="button-primary" type="button">New draft <span>+</span></button></div>
+            <section class="studio-card queue-card card-accent-blue" aria-labelledby="queue-title">
+              <div class="card-heading"><div class="heading-with-step"><span class="section-step">02</span><div><div class="section-kicker">REVIEW THE WORK</div><h2 id="queue-title">Editorial queue.</h2><p class="section-intro">Select an article to inspect or edit it.</p></div></div><button id="new-draft" class="button-primary" type="button">New draft <span>+</span></button></div>
               <div id="queue-list" class="queue-list"><p class="empty-state">Loading the editorial queue…</p></div>
             </section>
 
-            <section id="editor-card" class="studio-card editor-card is-hidden" aria-labelledby="editor-title">
+            <section id="editor-card" class="studio-card editor-card card-accent-jade is-hidden" aria-labelledby="editor-title">
               <div class="card-heading"><div><div class="section-kicker">ARTICLE WORKSPACE</div><h2 id="editor-title">New draft.</h2></div><span id="editor-status" class="status-badge">DRAFT</span></div>
               <form id="draft-form" class="draft-form">
                 <input id="post-id" type="hidden" />
@@ -122,14 +128,14 @@
             </section>
           </div>
 
-          <section class="studio-card audit-card" aria-labelledby="audit-title">
-            <div class="card-heading"><div><div class="section-kicker">ACCOUNTABILITY</div><h2 id="audit-title">Recent control events.</h2></div><span class="safe-pill">AUDIT LOG</span></div>
+          <section class="studio-card audit-card card-accent-slate" aria-labelledby="audit-title">
+            <div class="card-heading"><div><div class="section-kicker">SYSTEM HISTORY</div><h2 id="audit-title">What has happened recently.</h2><p class="section-intro">A plain record of jobs, drafts and publishing decisions.</p></div><span class="safe-pill">AUDIT LOG</span></div>
             <div id="audit-list" class="audit-list"><p class="empty-state">Loading audit history…</p></div>
           </section>
         </section>
       </main>
       <footer class="studio-footer"><span>AEO Expert / Editorial control plane</span><span>Draft authority is separate from site authority.</span></footer>
     </div>
-    <script type="module" src="studio.js?v=20260729-studio"></script>
+    <script type="module" src="studio.js?v=20260729-studio-v2"></script>
   </body>
 </html>
