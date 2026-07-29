@@ -7,6 +7,8 @@
 - [Homepage](https://aeoexpert.uk/): Overview of the AEO Expert operating model, AEO Visibility Quick Skim, service tiers, and frequently asked questions.
 - [Insights](https://aeoexpert.uk/insights/): A curated research journal covering AEO foundations, GEO citation research, schema, technical SEO and AI visibility measurement.
 - [What is AEO?](https://aeoexpert.uk/insights/what-is-aeo/): An evidence-aware explanation of Answer Engine Optimisation, technical SEO and GEO for UK B2B teams.
+<!-- GENERATED_INSIGHTS_LLMS_START -->
+<!-- GENERATED_INSIGHTS_LLMS_END -->
 - [Insights RSS](https://aeoexpert.uk/insights/rss.xml): Machine-readable feed of published AEO Expert research.
 
 ## Core concepts

@@ -2,6 +2,7 @@ node_modules/
 .firecrawl/
 .DS_Store
 /studio/config.js
+/supabase/.temp/
 **/__pycache__/
 *.py[cod]
 /tmp/

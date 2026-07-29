@@ -2,6 +2,75 @@
 -- Safe default: Hermes can be connected later as a draft writer, but cannot
 -- publish or touch site code unless a separate, time-boxed capability is armed.
 
+create table if not exists public.insights_categories (
+  id uuid primary key default gen_random_uuid(),
+  slug text not null unique,
+  name text not null,
+  description text,
+  sort_order integer not null default 0,
+  created_at timestamptz not null default now()
+);
+
+create table if not exists public.insights_posts (
+  id uuid primary key default gen_random_uuid(),
+  slug text not null unique,
+  title text not null,
+  kicker text,
+  excerpt text,
+  body_markdown text not null default '',
+  category_slug text references public.insights_categories(slug) on update cascade on delete set null,
+  status text not null default 'draft' check (status in ('draft', 'review', 'published', 'archived')),
+  published_at timestamptz,
+  featured_image_path text,
+  seo_title text,
+  meta_description text,
+  canonical_url text,
+  author_name text not null default 'AEO Expert',
+  created_by uuid references auth.users(id) on delete set null,
+  reviewed_by uuid references auth.users(id) on delete set null,
+  created_at timestamptz not null default now(),
+  updated_at timestamptz not null default now(),
+  check (status <> 'published' or published_at is not null)
+);
+
+create table if not exists public.insights_roles (
+  user_id uuid primary key references auth.users(id) on delete cascade,
+  role text not null check (role in ('admin', 'editor')),
+  created_at timestamptz not null default now()
+);
+
+create index if not exists insights_posts_status_published_at_idx
+  on public.insights_posts (status, published_at desc);
+create index if not exists insights_posts_category_slug_idx
+  on public.insights_posts (category_slug);
+
+create or replace function public.set_insights_updated_at()
+returns trigger
+language plpgsql
+set search_path = public
+as $$
+begin
+  new.updated_at = now();
+  return new;
+end;
+$$;
+
+drop trigger if exists set_insights_posts_updated_at on public.insights_posts;
+create trigger set_insights_posts_updated_at
+before update on public.insights_posts
+for each row execute function public.set_insights_updated_at();
+
+insert into public.insights_categories (slug, name, description, sort_order)
+values
+  ('aeo-foundations', 'AEO foundations', 'Answer structure, extractability and buyer questions.', 10),
+  ('geo-citation', 'GEO citation research', 'Evidence, authority, entities and attribution.', 20),
+  ('schema-technical-seo', 'Schema & technical SEO', 'Crawlability, structured data and agent-ready HTML.', 30),
+  ('measurement', 'Measurement & case evidence', 'Benchmarks, visibility signals and commercial outcomes.', 40)
+on conflict (slug) do update set
+  name = excluded.name,
+  description = excluded.description,
+  sort_order = excluded.sort_order;
+
 alter table public.insights_posts
   add column if not exists evidence_refs jsonb not null default '[]'::jsonb;
 

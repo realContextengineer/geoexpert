@@ -1,11 +1,14 @@
 {
   "scripts": {
+    "build": "npm run build:css && npm run build:studio-config",
     "build:css": "tailwindcss -i ./css/tailwind.css -o ./css/main.css --minify",
+    "build:studio-config": "node tools/write-studio-config.mjs",
     "watch:css": "tailwindcss -i ./css/tailwind.css -o ./css/main.css --watch",
-    "check": "node --check js/main.js"
+    "check": "node --check js/main.js && node --check studio/studio.js && python3 -m py_compile services/hermes_bridge/control_client.py services/hermes_bridge/bridge.py services/hermes_bridge/publisher.py tools/query_aeo_qdrant.py"
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.3",
+    "supabase": "^2.110.0",
     "tailwindcss": "^4.3.3"
   }
 }

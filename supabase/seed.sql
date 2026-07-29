@@ -1,0 +1,2 @@
+-- Production content is managed through AEO Expert Studio.
+-- Keep local development deterministic; migrations create the topic taxonomy.

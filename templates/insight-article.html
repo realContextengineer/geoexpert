@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="${meta_description}" />
+    <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
+    <meta name="theme-color" content="#071016" />
+    <link rel="canonical" href="${canonical_url}" />
+    <link rel="alternate" type="application/rss+xml" title="AEO Expert Insights" href="https://aeoexpert.uk/insights/rss.xml" />
+    <link rel="stylesheet" href="../../css/main.css?v=20260729-insights-journal" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <title>${seo_title}</title>
+    <script type="application/ld+json">${json_ld}</script>
+  </head>
+  <body>
+    <div class="page-depth" aria-hidden="true"></div>
+    <div class="page-shell mx-auto w-[min(100%-2rem,80rem)] lg:w-[min(100%-3rem,80rem)]">
+      <header class="sticky top-0 z-30 flex min-h-20 items-center justify-between border-b border-white/10 bg-[#071016]/80 backdrop-blur-xl">
+        <a class="group inline-flex items-center gap-3" href="../../" aria-label="AEO Expert homepage">
+          <span class="grid size-8 place-items-center rounded-lg border border-jade/70 text-sm font-extrabold text-jade">A</span>
+          <span class="text-sm font-extrabold tracking-tight text-paper">AEO <span class="text-bronze">Expert</span></span>
+        </a>
+        <nav class="flex items-center gap-4 text-xs font-semibold sm:gap-6" aria-label="Article navigation">
+          <a class="nav-link" href="../">All insights</a>
+          <a class="button-quiet !min-h-10 !rounded-full !px-4" href="../../#scanner">Quick Skim ↗</a>
+        </nav>
+      </header>
+
+      <main class="article-wrap pb-16 lg:pb-24">
+        <article aria-labelledby="article-title">
+          <header class="article-hero article-journal-hero mt-4">
+            <nav class="article-breadcrumb" aria-label="Breadcrumb">
+              <a href="../../">Home</a><span aria-hidden="true">/</span><a href="../">Insights</a><span aria-hidden="true">/</span><span>${category_name}</span>
+            </nav>
+            <p class="widget-label mt-8 text-jade">${kicker}</p>
+            <h1 id="article-title" class="mt-5 max-w-4xl text-balance text-5xl font-extrabold leading-[.94] tracking-[-.065em] text-paper sm:text-6xl">${title}</h1>
+            <p class="mt-6 max-w-2xl text-lg leading-7 text-slate-300">${excerpt}</p>
+            <div class="article-byline">
+              <span>AEO EXPERT EDITORIAL DESK</span><span>${reading_minutes} MIN READ</span><time datetime="${published_date_iso}">PUBLISHED ${published_date_display}</time>
+            </div>
+          </header>
+
+          <div class="article-layout mt-8">
+            <aside class="article-toc" aria-label="Article policy">
+              <p class="widget-label text-jade">EDITORIAL STANDARD</p>
+              <div class="article-toc-note"><span>EVIDENCE-LED</span><p>Claims are bounded by their sources. Observations and interpretation remain visibly separate.</p></div>
+            </aside>
+            <div class="article-body">
+              ${article_body}
+              ${evidence_section}
+              <aside class="article-callout">
+                <p class="widget-label text-bronze">NEXT PRACTICAL STEP</p>
+                <h2>Test one buying question.</h2>
+                <p>Use AEO Expert’s Quick Skim for a bounded first-pass view of retrieval, answer structure and evidence signals.</p>
+                <a class="button-primary mt-4" href="../../#scanner">Run the AEO Quick Skim <span aria-hidden="true">↗</span></a>
+              </aside>
+            </div>
+          </div>
+        </article>
+      </main>
+      <footer class="border-t border-white/10 py-8 text-xs text-slate-400">
+        <div class="flex flex-wrap justify-between gap-4"><span>AEO Expert / UK B2B AI search visibility</span><a class="nav-link" href="../">Back to Insights</a></div>
+      </footer>
+    </div>
+  </body>
+</html>

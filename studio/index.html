@@ -19,7 +19,7 @@
           <span class="studio-mark">A</span>
           <span>AEO <b>Expert</b><small>STUDIO</small></span>
         </a>
-        <div class="studio-header-meta"><span class="status-dot"></span><span>LOCAL CONTROL PLANE</span><a href="../insights/">View Insights ↗</a></div>
+        <div class="studio-header-meta"><span class="status-dot"></span><span>EDITORIAL CONTROL PLANE</span><a href="../insights/">View Insights ↗</a></div>
       </header>
 
       <main>
@@ -56,9 +56,14 @@
             <div class="policy-grid">
               <article class="policy-panel" data-policy-scope="editorial">
                 <div class="policy-panel-head"><div><span class="policy-label">EDITORIAL AUTONOMY</span><h3 id="editorial-mode">Draft only</h3></div><span class="policy-icon">✦</span></div>
-                <p>Controls whether Hermes may move beyond drafting. Human publishing remains available to the owner.</p>
-                <div class="policy-state"><span class="status-dot"></span><span id="editorial-expires">Hermes cannot publish</span></div>
-                <div class="policy-actions"><button class="button-quiet" data-policy-action="draft" type="button">Keep draft-only</button><button class="button-primary" data-policy-action="publish" type="button">Arm publishing override</button></div>
+                <p>Review is the normal gate. Auto-publish is a temporary, logged exception; emergency stop halts editorial work.</p>
+                <div class="policy-state"><span class="status-dot"></span><span id="editorial-expires">Every release needs approval</span></div>
+                <div class="policy-actions">
+                  <button class="button-quiet" data-policy-action="review" type="button">Review required</button>
+                  <button class="button-quiet" data-policy-action="draft" type="button">Draft only</button>
+                  <button class="button-primary" data-policy-action="publish" type="button">Auto-publish 2 hours</button>
+                  <button class="button-danger" data-policy-action="disabled" type="button">Emergency stop</button>
+                </div>
               </article>
               <article class="policy-panel policy-locked" data-policy-scope="site">
                 <div class="policy-panel-head"><div><span class="policy-label">SITE MAINTENANCE</span><h3>Code locked</h3></div><span class="policy-icon">⌁</span></div>
@@ -67,6 +72,32 @@
                 <div class="policy-actions"><button class="button-quiet" type="button" disabled>Future capability</button></div>
               </article>
             </div>
+          </section>
+
+          <section class="studio-card agent-card" aria-labelledby="agent-jobs-title">
+            <div class="card-heading"><div><div class="section-kicker">AEO EXPERT / JOB BRIDGE</div><h2 id="agent-jobs-title">Give Hermes a bounded job.</h2></div><span class="safe-pill">NO SITE-CODE ACCESS</span></div>
+            <form id="agent-job-form" class="agent-job-form">
+              <label>Job type
+                <select id="agent-job-type">
+                  <option value="article_research">Research an article</option>
+                  <option value="article_draft">Draft an article</option>
+                  <option value="customer_question">Answer a customer question</option>
+                  <option value="quick_skim_interpretation">Interpret a Quick Skim</option>
+                  <option value="visibility_report">Interpret visibility data</option>
+                </select>
+              </label>
+              <label class="agent-job-brief">Brief or question
+                <textarea id="agent-job-brief" rows="3" placeholder="What should AEO Expert research or explain?" required></textarea>
+              </label>
+              <button class="button-primary" type="submit">Queue for AEO Expert <span>↗</span></button>
+            </form>
+            <p id="agent-job-message" class="studio-message" role="status"></p>
+            <div id="agent-job-list" class="job-list"><p class="empty-state">No Hermes jobs queued.</p></div>
+          </section>
+
+          <section class="studio-card releases-card" aria-labelledby="releases-title">
+            <div class="card-heading"><div><div class="section-kicker">RELEASE GATE</div><h2 id="releases-title">Publication requests.</h2></div><span class="safe-pill">HUMAN APPROVAL</span></div>
+            <div id="release-list" class="release-list"><p class="empty-state">No publication requests.</p></div>
           </section>
 
           <div class="studio-columns">
@@ -85,7 +116,7 @@
                 <div class="form-grid"><label>SEO title<input id="post-seo-title" /></label><label>Meta description<input id="post-meta-description" /></label></div>
                 <label>Article body (Markdown)<textarea id="post-body" rows="12" required></textarea></label>
                 <label>Evidence references <span class="field-hint">one URL or Qdrant/source reference per line</span><textarea id="post-evidence" rows="4" placeholder="https://source.example/paper"></textarea></label>
-                <div class="editor-actions"><button class="button-quiet" id="save-draft" type="submit">Save draft</button><button class="button-quiet" id="mark-review" type="button">Send to review</button><button class="button-primary" id="publish-post" type="button">Publish note ↗</button></div>
+                <div class="editor-actions"><button class="button-quiet" id="save-draft" type="submit">Save draft</button><button class="button-quiet" id="mark-review" type="button">Send to review</button><button class="button-primary" id="publish-post" type="button">Request publication ↗</button></div>
               </form>
               <p id="editor-message" class="studio-message" role="status"></p>
             </section>

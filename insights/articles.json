@@ -1,0 +1,16 @@
+{
+  "articles": [
+    {
+      "slug": "what-is-aeo",
+      "title": "What is AEO, and does your business need it?",
+      "kicker": "FOUNDATION / AEO",
+      "excerpt": "A plain-English working model for retrievability, extraction and citation potential.",
+      "category_slug": "aeo-foundations",
+      "category_name": "AEO foundations",
+      "published_at": "2026-07-29T08:00:00Z",
+      "updated_at": "2026-07-29T08:00:00Z",
+      "reading_minutes": 6,
+      "generated": false
+    }
+  ]
+}
