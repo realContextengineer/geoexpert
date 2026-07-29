@@ -13,6 +13,18 @@ AEO Expert helps UK B2B organisations become easier for people, search engines, 
 
 The AEO Visibility Quick Skim accepts a public website URL and target keywords. The current homepage interaction is a front-end diagnostic demonstration. A paid report should only be offered after a real scanning, reporting, and Stripe checkout service is connected.
 
+## Insights research journal
+
+The AEO Expert Insights journal publishes evidence-led guides and field notes about technical SEO, Answer Engine Optimisation, Generative Engine Optimisation, structured data, agent-ready websites and AI visibility measurement.
+
+- Insights hub: https://aeoexpert.uk/insights/
+- Published foundation guide: https://aeoexpert.uk/insights/what-is-aeo/
+- RSS feed: https://aeoexpert.uk/insights/rss.xml
+
+The public journal uses a curated article stream, collapsible topic libraries and a monthly archive. Draft placeholders are not article URLs and must not be treated as published evidence. New pages enter the sitemap, RSS feed and this guide only after complete content and evidence checks exist.
+
+The editorial cadence is a maximum of two publications per week: one substantial guide and one focused field note. Publication should pause when evidence, originality or practical value is insufficient.
+
 ## Service pathways
 
 - Technical AI Search Audit: Diagnosis of technical retrieval paths, entity clarity, and answer extraction readiness.

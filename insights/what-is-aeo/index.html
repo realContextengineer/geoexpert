@@ -3,10 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="What is Answer Engine Optimisation? A concise, evidence-aware explanation for UK B2B teams." />
+    <meta name="description" content="What is Answer Engine Optimisation? An evidence-aware explanation of AEO, SEO and GEO for UK B2B teams." />
+    <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
     <meta name="theme-color" content="#071016" />
     <link rel="canonical" href="https://aeoexpert.uk/insights/what-is-aeo/" />
-    <link rel="stylesheet" href="../../css/main.css?v=20260729-insights" />
+    <link rel="alternate" type="application/rss+xml" title="AEO Expert Insights" href="https://aeoexpert.uk/insights/rss.xml" />
+    <link rel="stylesheet" href="../../css/main.css?v=20260729-insights-journal" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -14,17 +16,57 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Article",
-        "@id": "https://aeoexpert.uk/insights/what-is-aeo/#article",
-        "url": "https://aeoexpert.uk/insights/what-is-aeo/",
-        "headline": "What is AEO, and does your business need it?",
-        "description": "A concise, evidence-aware explanation of Answer Engine Optimisation for UK B2B teams.",
-        "datePublished": "2026-07-29",
-        "dateModified": "2026-07-29",
-        "author": { "@id": "https://aeoexpert.uk/#organization" },
-        "publisher": { "@id": "https://aeoexpert.uk/#organization" },
-        "isPartOf": { "@id": "https://aeoexpert.uk/insights/#page" },
-        "inLanguage": "en-GB"
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://aeoexpert.uk/#organization",
+            "name": "AEO Expert",
+            "url": "https://aeoexpert.uk/",
+            "email": "hello@aeoexpert.uk"
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://aeoexpert.uk/#website",
+            "url": "https://aeoexpert.uk/",
+            "name": "AEO Expert",
+            "publisher": { "@id": "https://aeoexpert.uk/#organization" },
+            "inLanguage": "en-GB"
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://aeoexpert.uk/insights/what-is-aeo/#webpage",
+            "url": "https://aeoexpert.uk/insights/what-is-aeo/",
+            "name": "What is AEO, and does your business need it?",
+            "isPartOf": { "@id": "https://aeoexpert.uk/#website" },
+            "breadcrumb": { "@id": "https://aeoexpert.uk/insights/what-is-aeo/#breadcrumb" },
+            "mainEntity": { "@id": "https://aeoexpert.uk/insights/what-is-aeo/#article" },
+            "inLanguage": "en-GB"
+          },
+          {
+            "@type": "BlogPosting",
+            "@id": "https://aeoexpert.uk/insights/what-is-aeo/#article",
+            "url": "https://aeoexpert.uk/insights/what-is-aeo/",
+            "mainEntityOfPage": { "@id": "https://aeoexpert.uk/insights/what-is-aeo/#webpage" },
+            "headline": "What is AEO, and does your business need it?",
+            "description": "An evidence-aware explanation of Answer Engine Optimisation for UK B2B teams.",
+            "datePublished": "2026-07-29",
+            "dateModified": "2026-07-29",
+            "author": { "@id": "https://aeoexpert.uk/#organization" },
+            "publisher": { "@id": "https://aeoexpert.uk/#organization" },
+            "articleSection": "AEO foundations",
+            "keywords": ["Answer Engine Optimisation", "AEO", "SEO", "GEO", "AI search visibility"],
+            "inLanguage": "en-GB"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://aeoexpert.uk/insights/what-is-aeo/#breadcrumb",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://aeoexpert.uk/" },
+              { "@type": "ListItem", "position": 2, "name": "Insights", "item": "https://aeoexpert.uk/insights/" },
+              { "@type": "ListItem", "position": 3, "name": "What is AEO?" }
+            ]
+          }
+        ]
       }
     </script>
   </head>
@@ -32,28 +74,103 @@
     <div class="page-depth" aria-hidden="true"></div>
     <div class="page-shell mx-auto w-[min(100%-2rem,80rem)] lg:w-[min(100%-3rem,80rem)]">
       <header class="sticky top-0 z-30 flex min-h-20 items-center justify-between border-b border-white/10 bg-[#071016]/80 backdrop-blur-xl">
-        <a class="group inline-flex items-center gap-3" href="../../" aria-label="AEO Expert homepage"><span class="grid size-8 place-items-center rounded-lg border border-jade/70 text-sm font-extrabold text-jade">A</span><span class="text-sm font-extrabold tracking-tight text-paper">AEO <span class="text-bronze">Expert</span></span></a>
-        <nav class="flex items-center gap-4 text-xs font-semibold sm:gap-6" aria-label="Article navigation"><a class="nav-link" href="../">All insights</a><a class="button-quiet !min-h-10 !rounded-full !px-4" href="../../#scanner">Run a Quick Skim ↗</a></nav>
+        <a class="group inline-flex items-center gap-3" href="../../" aria-label="AEO Expert homepage">
+          <span class="grid size-8 place-items-center rounded-lg border border-jade/70 text-sm font-extrabold text-jade">A</span>
+          <span class="text-sm font-extrabold tracking-tight text-paper">AEO <span class="text-bronze">Expert</span></span>
+        </a>
+        <nav class="flex items-center gap-4 text-xs font-semibold sm:gap-6" aria-label="Article navigation">
+          <a class="nav-link" href="../">All insights</a>
+          <a class="button-quiet !min-h-10 !rounded-full !px-4" href="../../#scanner">Quick Skim ↗</a>
+        </nav>
       </header>
+
       <main class="article-wrap pb-16 lg:pb-24">
         <article aria-labelledby="article-title">
-          <header class="article-hero mt-4"><p class="widget-label text-jade">FOUNDATION / AEO · 29 JUL 2026</p><h1 id="article-title" class="mt-6 max-w-4xl text-balance text-5xl font-extrabold leading-[.94] tracking-[-.065em] text-paper sm:text-6xl">What is AEO, and does your business need it?</h1><p class="mt-6 max-w-2xl text-lg leading-7 text-slate-300">Answer Engine Optimisation structures useful content so AI-powered search can extract a clear answer and attribute the source. It complements technical SEO; it does not replace the need for a fast, crawlable website.</p><div class="insight-meta"><span>6 MIN READ</span><span>EDITORIAL NOTE / EVIDENCE-AWARE</span></div></header>
-          <div class="article-body mt-8">
-            <p class="article-kicker">BOTTOM LINE</p>
-            <p class="article-lead">AEO is the practice of making a business’s important answers easy for answer engines to find, understand and reuse. For a UK B2B company, that means clear answer-first content, technically retrievable pages, explicit entities and evidence that can be checked—not a promise of rankings or guaranteed AI citations.</p>
-            <h2>How is AEO different from traditional SEO?</h2>
-            <p>Technical SEO makes a website available to retrieval systems through crawlability, speed, internal paths and clean page structure. AEO adds an extraction problem: can an engine identify the direct answer to a buyer’s question without having to infer it from vague marketing language?</p>
-            <p>AEO therefore favours explicit questions, self-contained answers, descriptive headings, useful lists, visible specifications and structured data that clarifies what the page is about. These patterns can support extraction, but they do not force an engine to cite a page.</p>
-            <h2>Where does GEO fit?</h2>
-            <p>GEO, or Generative Engine Optimisation, is commonly used for the wider authority and citation problem across generative systems. It includes the evidence around an entity: expert provenance, third-party references, consistent business details and source material that makes a recommendation defensible.</p>
-            <p>The distinction is useful as a working model, but it is not a settled academic taxonomy. The AEO Expert Evidence Library records vendor definitions alongside academic research and keeps that difference visible.</p>
-            <h2>What should a business do first?</h2>
-            <p>Start with one commercial buying question. Check whether the relevant page can be retrieved, whether the answer appears directly and whether the business is described consistently across its own site and credible external sources. Measure each layer separately before making a larger investment.</p>
-            <aside class="article-callout"><p class="widget-label text-bronze">NEXT PRACTICAL STEP</p><h2>Test one buying question.</h2><p>AEO Expert’s Quick Skim gives a first-pass view of retrieval, answer structure and evidence signals before a deeper audit is considered.</p><a class="button-primary mt-4" href="../../#scanner">Run the AEO Quick Skim ↘</a></aside>
+          <header class="article-hero article-journal-hero mt-4">
+            <nav class="article-breadcrumb" aria-label="Breadcrumb">
+              <a href="../../">Home</a><span aria-hidden="true">/</span><a href="../">Insights</a><span aria-hidden="true">/</span><span>AEO foundations</span>
+            </nav>
+            <p class="widget-label mt-8 text-jade">FOUNDATION / AEO</p>
+            <h1 id="article-title" class="mt-5 max-w-4xl text-balance text-5xl font-extrabold leading-[.94] tracking-[-.065em] text-paper sm:text-6xl">What is AEO, and does your business need it?</h1>
+            <p class="mt-6 max-w-2xl text-lg leading-7 text-slate-300">Answer Engine Optimisation structures useful content so AI-powered search can extract a clear answer and attribute the source. AEO complements technical SEO; AEO does not replace the need for a fast, crawlable and credible website.</p>
+            <div class="article-byline">
+              <span>AEO EXPERT EDITORIAL DESK</span><span>6 MIN READ</span><time datetime="2026-07-29">PUBLISHED 29 JUL 2026</time>
+            </div>
+          </header>
+
+          <div class="article-executive mt-6" aria-labelledby="executive-title">
+            <div><span aria-hidden="true">⚡</span><p class="widget-label">EXECUTIVE ANSWER</p></div>
+            <p id="executive-title">AEO is the practice of making a business’s important answers easy for answer engines to find, understand and reuse. For a UK B2B company, AEO combines answer-first content, technically retrievable pages, explicit entities and checkable evidence. AEO cannot guarantee rankings, citations or commercial outcomes.</p>
+          </div>
+
+          <div class="article-layout mt-8">
+            <aside class="article-toc" aria-label="On this page">
+              <p class="widget-label text-jade">ON THIS PAGE</p>
+              <nav>
+                <a href="#difference">AEO and traditional SEO</a>
+                <a href="#geo">Where GEO fits</a>
+                <a href="#first-step">The first practical step</a>
+                <a href="#evidence">Evidence and limitations</a>
+              </nav>
+              <div class="article-toc-note"><span>EDITORIAL POLICY</span><p>Claims are bounded by their sources. Definitions are working models, not guaranteed ranking formulas.</p></div>
+            </aside>
+
+            <div class="article-body">
+              <section id="difference" class="scroll-mt-32">
+                <p class="article-kicker">01 / FINDABLE TO ANSWERABLE</p>
+                <h2>How is AEO different from traditional SEO?</h2>
+                <p class="article-answer">Technical SEO makes a website available to retrieval systems through crawlability, performance, internal paths and semantic page structure. AEO asks a second question: can an answer engine identify the direct response to a buyer’s question without inferring meaning from vague marketing language?</p>
+                <p>AEO therefore favours explicit questions, self-contained explanations, descriptive headings, useful lists, visible specifications and structured data that clarifies page meaning. These patterns support extraction, but no formatting technique can force an engine to cite a page.</p>
+                <div class="article-comparison" role="group" aria-label="SEO, AEO and GEO comparison">
+                  <div class="comparison-seo"><span>SEO</span><strong>Findable</strong><p>Can a system reach and understand the source?</p></div>
+                  <div class="comparison-aeo"><span>AEO</span><strong>Answerable</strong><p>Can a system isolate a useful answer?</p></div>
+                  <div class="comparison-geo"><span>GEO</span><strong>Citable</strong><p>Is the answer supported strongly enough to attribute?</p></div>
+                </div>
+              </section>
+
+              <section id="geo" class="scroll-mt-32">
+                <p class="article-kicker">02 / AUTHORITY LAYER</p>
+                <h2>Where does GEO fit?</h2>
+                <p class="article-answer">GEO, or Generative Engine Optimisation, is commonly used for the authority and citation problem across generative systems. GEO considers the evidence surrounding an entity: provenance, third-party references, consistent business facts and source material that makes attribution defensible.</p>
+                <p>The distinction between SEO, AEO and GEO is useful as an operating model, but the terminology is not a settled universal taxonomy. AEO Expert keeps vendor definitions, academic findings and observed platform behaviour visibly separated.</p>
+              </section>
+
+              <section id="first-step" class="scroll-mt-32">
+                <p class="article-kicker">03 / PRACTICAL ACTION</p>
+                <h2>What should a business do first?</h2>
+                <p class="article-answer">Start with one commercial buying question and one relevant page. Check whether the page is retrievable, whether the answer appears directly, and whether the business is described consistently across its website and credible external sources.</p>
+                <ol class="article-steps">
+                  <li><span>1</span><div><strong>Choose the buying question.</strong><p>Use a question a genuine prospect asks before contacting or selecting a supplier.</p></div></li>
+                  <li><span>2</span><div><strong>Test the relevant page.</strong><p>Separate technical retrieval, answer structure and supporting evidence.</p></div></li>
+                  <li><span>3</span><div><strong>Record the baseline.</strong><p>Keep observed citations, referral traffic and commercial outcomes as different measurements.</p></div></li>
+                </ol>
+              </section>
+
+              <section id="evidence" class="scroll-mt-32">
+                <p class="article-kicker">04 / SOURCES</p>
+                <h2>What evidence should guide AEO work?</h2>
+                <p class="article-answer">AEO work should begin with primary platform guidance, visible technical evidence and reproducible observations. Third-party studies can suggest useful hypotheses, but a study conducted on one dataset or answer engine should not be presented as a universal ranking rule.</p>
+                <ul class="article-sources">
+                  <li><a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">Google Search Central: AI features and your website <span aria-hidden="true">↗</span></a></li>
+                  <li><a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content">Google Search Central: helpful, reliable, people-first content <span aria-hidden="true">↗</span></a></li>
+                  <li><a href="https://schema.org/Article">Schema.org: Article structured data vocabulary <span aria-hidden="true">↗</span></a></li>
+                </ul>
+              </section>
+
+              <aside class="article-callout">
+                <p class="widget-label text-bronze">NEXT PRACTICAL STEP</p>
+                <h2>Test one buying question.</h2>
+                <p>AEO Expert’s Quick Skim gives a first-pass view of retrieval, answer structure and evidence signals before a deeper audit is considered.</p>
+                <a class="button-primary mt-4" href="../../#scanner">Run the AEO Quick Skim <span aria-hidden="true">↗</span></a>
+              </aside>
+            </div>
           </div>
         </article>
       </main>
-      <footer class="border-t border-white/10 py-8 text-xs text-slate-400"><div class="flex flex-wrap justify-between gap-4"><span>AEO Expert / UK B2B AI search visibility</span><a class="nav-link" href="../">Back to Insights</a></div></footer>
+
+      <footer class="border-t border-white/10 py-8 text-xs text-slate-400">
+        <div class="flex flex-wrap justify-between gap-4"><span>AEO Expert / UK B2B AI search visibility</span><a class="nav-link" href="../">Back to Insights</a></div>
+      </footer>
     </div>
   </body>
 </html>

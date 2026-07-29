@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AEO Expert Insights</title>
+    <link>https://aeoexpert.uk/insights/</link>
+    <description>Evidence-led research and field notes about SEO, Answer Engine Optimisation, Generative Engine Optimisation and AI search visibility.</description>
+    <language>en-gb</language>
+    <lastBuildDate>Wed, 29 Jul 2026 08:00:00 GMT</lastBuildDate>
+    <atom:link href="https://aeoexpert.uk/insights/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>What is AEO, and does your business need it?</title>
+      <link>https://aeoexpert.uk/insights/what-is-aeo/</link>
+      <guid isPermaLink="true">https://aeoexpert.uk/insights/what-is-aeo/</guid>
+      <pubDate>Wed, 29 Jul 2026 08:00:00 GMT</pubDate>
+      <category>AEO foundations</category>
+      <description>What Answer Engine Optimisation means, how AEO differs from traditional SEO, and where GEO fits.</description>
+    </item>
+  </channel>
+</rss>
